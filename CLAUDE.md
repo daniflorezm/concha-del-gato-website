@@ -51,14 +51,13 @@ Sin 3D ni más librerías de animación: mantener el stack acotado.
   icon.svg                     → favicon (concha del logo)
   /(marketing)/page.tsx        → landing
   /carta/page.tsx              → carta completa, pensada para móvil
-  /app/page.tsx                → destino del QR de la app: redirige a App Store o Google Play según el móvil
 /components
   /brand/logoPaths.ts          → trazados vectoriales del logo
   /brand/Logo.tsx              → logo ("mark" = concha + icono, "full" = con nombre)
   /brand/ShellFrame.tsx        → foto recortada con la silueta de la concha + trazo neón
   /brand/LineTexture.tsx       → textura de fondo de ilustraciones lineales
   /layout/SiteHeader.tsx, SiteFooter.tsx
-  /landing/*                   → Hero, IngredientMarquee, DishSpotlight, MenuIndex, VisitSection
+  /landing/*                   → Hero, IngredientMarquee, DishSpotlight, MenuIndex, VisitSection, AppDownload (botones a App Store y Google Play)
   /dish/HotspotPhoto.tsx       → foto con ingredientes tocables (landing y carta)
   /carta/MenuItem.tsx          → fila de plato en /carta (la miniatura despliega la foto)
 /data

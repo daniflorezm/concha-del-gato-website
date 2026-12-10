@@ -28,12 +28,19 @@ export const restaurant = {
   mapsEmbedUrl:
     "https://www.google.com/maps?q=C.+Virgen+de+Iciar+32,+28921+Alcorc%C3%B3n,+Madrid&output=embed",
   priceRange: "10–20 €",
-  // Enlaces de la app en las tiendas. La ruta /app (a la que apunta el QR
-  // impreso) redirige a uno u otro según el móvil. Vacío = aún sin enlace.
-  app: {
-    appStoreUrl: "",
-    playStoreUrl: "",
-  },
+  // Fichas de la app en las tiendas (botones "Descarga la app").
+  appStores: [
+    {
+      label: "App Store",
+      hint: "iPhone y iPad",
+      url: "https://apps.apple.com/es/app/la-concha-del-gato/id6817039702",
+    },
+    {
+      label: "Google Play",
+      hint: "Android",
+      url: "https://play.google.com/store/apps/details?id=com.oxes.conchadelgatoApp",
+    },
+  ],
 } as const;
 
 // Ordenado de lunes a domingo, como se lee un horario en España.
