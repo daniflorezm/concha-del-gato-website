@@ -34,7 +34,7 @@ export const restaurant = {
     "Pide a domicilio o para recoger",
     "Suma puntos con tus pedidos",
     "Toda la carta con fotos y precios",
-    "Sigue el estado de tu pedido",
+    "Sin esperas al teléfono",
   ],
   // Fichas de la app en las tiendas (botones "Descarga la app").
   appStores: [
