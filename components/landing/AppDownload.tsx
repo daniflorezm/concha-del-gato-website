@@ -7,7 +7,7 @@ export function AppDownload() {
       <div className="grid items-center gap-8 rounded-[2rem] border border-brand-gold/30 bg-background/60 px-5 py-8 sm:px-10 lg:grid-cols-[1.3fr_auto]">
         <div className="flex flex-col gap-5">
           <p className="text-xs uppercase tracking-[0.3em] text-brand-turquoise">
-            Nueva app · Pide y recoge
+            Nueva app · Pedidos y puntos
           </p>
           <h2 className="font-logo text-3xl text-brand-gold sm:text-4xl">Descarga la app</h2>
           <ul className="grid gap-x-8 gap-y-3 text-foreground/80 sm:grid-cols-2">

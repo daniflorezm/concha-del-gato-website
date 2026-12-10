@@ -28,12 +28,13 @@ export const restaurant = {
   mapsEmbedUrl:
     "https://www.google.com/maps?q=C.+Virgen+de+Iciar+32,+28921+Alcorc%C3%B3n,+Madrid&output=embed",
   priceRange: "10–20 €",
-  // Ventajas de la app, tomadas de su ficha en las tiendas.
+  // Ventajas de la app: pocas y cortas. El pedido a domicilio y los puntos
+  // los indica el restaurante; el resto sale de la ficha de las tiendas.
   appBenefits: [
-    "Pide con antelación y recógelo en el local",
-    "Sin esperas al teléfono ni malentendidos",
+    "Pide a domicilio o para recoger",
+    "Suma puntos con tus pedidos",
     "Toda la carta con fotos y precios",
-    "Sigue tu pedido y repite los anteriores",
+    "Sigue el estado de tu pedido",
   ],
   // Fichas de la app en las tiendas (botones "Descarga la app").
   appStores: [
