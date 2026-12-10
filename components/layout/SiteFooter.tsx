@@ -23,6 +23,20 @@ export function SiteFooter() {
             Cómo llegar
           </a>
         </p>
+        <p className="flex flex-wrap items-center justify-center gap-x-4">
+          <span className="text-xs uppercase tracking-[0.2em] text-foreground/40">Nuestra app</span>
+          {restaurant.appStores.map((store) => (
+            <a
+              key={store.label}
+              href={store.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-11 items-center px-1 hover:text-brand-turquoise"
+            >
+              {store.label}
+            </a>
+          ))}
+        </p>
       </div>
     </footer>
   );

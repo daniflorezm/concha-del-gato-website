@@ -1,3 +1,4 @@
+import { AppDownload } from "@/components/landing/AppDownload";
 import { DishSpotlight } from "@/components/landing/DishSpotlight";
 import { Hero } from "@/components/landing/Hero";
 import { IngredientMarquee } from "@/components/landing/IngredientMarquee";
@@ -38,6 +39,8 @@ export default function Home() {
       <MenuIndex />
 
       <VisitSection />
+
+      <AppDownload />
     </main>
   );
 }
