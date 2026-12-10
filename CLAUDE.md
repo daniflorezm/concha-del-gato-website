@@ -51,6 +51,7 @@ Sin 3D ni más librerías de animación: mantener el stack acotado.
   icon.svg                     → favicon (concha del logo)
   /(marketing)/page.tsx        → landing
   /carta/page.tsx              → carta completa, pensada para móvil
+  /app/page.tsx                → destino del QR de la app: redirige a App Store o Google Play según el móvil
 /components
   /brand/logoPaths.ts          → trazados vectoriales del logo
   /brand/Logo.tsx              → logo ("mark" = concha + icono, "full" = con nombre)
@@ -62,7 +63,7 @@ Sin 3D ni más librerías de animación: mantener el stack acotado.
   /carta/MenuItem.tsx          → fila de plato en /carta (la miniatura despliega la foto)
 /data
   dishes.ts                    → array tipado con todos los platos (ver esquema abajo)
-  restaurant.ts                → dirección, teléfono, horario, enlaces a Maps
+  restaurant.ts                → dirección, teléfono, horario, enlaces a Maps y a la app en las tiendas
 /public/images/platos/*.webp   → fotos reales (verticales recortadas a 4:5 centradas en el plato, ≤1600px)
 ```
 

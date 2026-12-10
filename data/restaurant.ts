@@ -28,6 +28,12 @@ export const restaurant = {
   mapsEmbedUrl:
     "https://www.google.com/maps?q=C.+Virgen+de+Iciar+32,+28921+Alcorc%C3%B3n,+Madrid&output=embed",
   priceRange: "10–20 €",
+  // Enlaces de la app en las tiendas. La ruta /app (a la que apunta el QR
+  // impreso) redirige a uno u otro según el móvil. Vacío = aún sin enlace.
+  app: {
+    appStoreUrl: "",
+    playStoreUrl: "",
+  },
 } as const;
 
 // Ordenado de lunes a domingo, como se lee un horario en España.
