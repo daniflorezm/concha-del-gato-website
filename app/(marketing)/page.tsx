@@ -16,6 +16,8 @@ export default function Home() {
     <main className="flex flex-col gap-24 pb-24 sm:gap-32">
       {heroDish && <Hero dish={heroDish} />}
 
+      <AppDownload />
+
       <IngredientMarquee />
 
       <section id="platos" className="flex scroll-mt-24 flex-col gap-24 sm:gap-36">
@@ -39,8 +41,6 @@ export default function Home() {
       <MenuIndex />
 
       <VisitSection />
-
-      <AppDownload />
     </main>
   );
 }

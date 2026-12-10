@@ -8,7 +8,7 @@ Web de presentación de un restaurante peruano de barrio en Alcorcón (Madrid). 
 
 Lo personal viene del diseño con la marca real (concha, neón, carta impresa), no de efectos técnicos.
 
-No es un sistema de pedidos ni reservas (por ahora).
+No es un sistema de pedidos ni reservas (por ahora). Los pedidos (a domicilio o para recoger) y el sistema de puntos están en la app del restaurante (App Store y Google Play); la web solo enlaza a ella, con un bloque "Descarga la app" justo debajo del Hero.
 
 **Descartado** (probado por el cliente, no queda bien): visor 3D de platos, modelos generados desde foto, vídeos generados con IA y edición/recorte de fotos con IA. No volver a proponerlo: la comida de la web tiene que ser la real, sin retoques generativos.
 
