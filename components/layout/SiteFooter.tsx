@@ -19,6 +19,9 @@ export function SiteFooter() {
           <Link href="/carta" className="inline-flex h-11 items-center px-1 hover:text-brand-turquoise">
             Carta
           </Link>
+          <a href={restaurant.menuDelDiaUrl} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center px-1 hover:text-brand-turquoise">
+            Menú del día
+          </a>
           <a href={restaurant.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center px-1 hover:text-brand-turquoise">
             Cómo llegar
           </a>
