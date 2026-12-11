@@ -37,6 +37,8 @@ export const restaurant = {
     "Sin esperas al teléfono",
   ],
   // Fichas de la app en las tiendas (botones "Descarga la app").
+  /** Web aparte con el menú del día (cambia a diario; la mantiene el restaurante). */
+  menuDelDiaUrl: "https://menu-del-dia-concha.vercel.app/",
   appStores: [
     {
       label: "App Store",

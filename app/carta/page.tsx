@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { MenuItem } from "@/components/carta/MenuItem";
 import { categoriesWithDishes } from "@/data/dishes";
+import { restaurant } from "@/data/restaurant";
 
 export const metadata: Metadata = {
   title: "Carta",
@@ -23,6 +24,14 @@ export default function CartaPage() {
           Menú
         </h1>
         <span className="h-px w-24 bg-brand-gold" />
+        <a
+          href={restaurant.menuDelDiaUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2 inline-flex min-h-11 items-center gap-2 rounded-full border border-brand-gold/60 px-5 py-2 text-sm uppercase tracking-[0.2em] text-brand-gold transition-colors hover:border-brand-magenta hover:text-foreground"
+        >
+          Ver el menú del día <span aria-hidden>→</span>
+        </a>
       </div>
 
       <nav

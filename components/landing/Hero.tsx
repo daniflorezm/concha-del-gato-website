@@ -72,6 +72,14 @@ export function Hero({ dish }: HeroProps) {
             Ver la carta
           </Link>
           <a
+            href={restaurant.menuDelDiaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-brand-gold px-7 py-3 text-sm font-medium uppercase tracking-[0.2em] text-brand-gold transition-colors hover:bg-brand-gold hover:text-background"
+          >
+            Menú del día
+          </a>
+          <a
             href="#visitanos"
             className="inline-flex h-11 items-center text-sm uppercase tracking-[0.2em] text-brand-gold underline-offset-8 hover:text-brand-turquoise hover:underline"
           >
